@@ -9,7 +9,6 @@ void function(void) {
 	//printf("\n");
 	printf("                @     @      @      @   @ \n");
 	printf("                @@   @@     @ @     @@  @ \n");
-	printf("                @ @ @ @    @   @    @ @ @ \n");
-	printf("                @  @  @   @@@@@@@   @  @@ \n");
-	printf("                @     @  @       @  @   @ \n");
+	printf("                @ @ @ @    @@@@@    @ @ @ \n");
+	printf("                @  @  @   @     @   @  @@ \n");
 }
