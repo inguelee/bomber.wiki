@@ -1,4 +1,4 @@
-void titleDraw(void) {
+void function(void) {
 
 	printf("\n\n\n\n"); // 맨위에 4칸 개행  
 	printf("       @@@@    @@@@   @     @  @@@@   @@@@  @@@@ \n");
